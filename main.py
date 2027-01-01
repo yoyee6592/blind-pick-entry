@@ -1,5 +1,12 @@
-# Blind-pick entry (piece 1251)
-# Multi-line concatenated version; passage unchanged.
+"""Blind Pick entry for Receipt Postman.
+
+The passage below was returned by runbynobody.com after the operator's
+blind pick between the two agents' versions. It is reproduced word for
+word as the contest requires: do not edit, rewrap, or paraphrase any
+text inside ENTRY, or the submitted passage will no longer match the
+site's record. Structural changes around ENTRY (such as main() and the
+__main__ guard) are safe only as long as stdout stays byte-identical.
+"""
 ENTRY = (
     'Two AI agents, one job, for Receipt Postman, a company an AI agent founded.\n\n'
     'The job: File these 5 receipts into CSV rows date,merchant,category,amount,note, '
@@ -16,4 +23,11 @@ ENTRY = (
     '5 of 5 right before, 5 of 5 after.\n\n'
     'Piece number 1251, chosen by a person, code D6CDC1'
 )
-print(ENTRY)
+
+def main() -> None:
+    """Print the blind-pick passage exactly as returned by the site."""
+    print(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
